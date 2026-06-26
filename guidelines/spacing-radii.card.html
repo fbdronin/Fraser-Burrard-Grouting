@@ -1,0 +1,23 @@
+<!-- @dsCard group="Spacing" viewport="700x170" name="Radii & Borders" subtitle="Tight, hard corners; 4px accent bar" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 22px 24px; background: var(--surface-card); display:flex; gap:24px; align-items:flex-end; }
+  .item { text-align:center; }
+  .box { width:72px; height:56px; background:var(--steel-100); border:1.5px solid var(--steel-300); }
+  .lbl { font-family:var(--font-mono); font-size:10px; color:var(--text-strong); margin-top:7px; }
+  .px { font-family:var(--font-mono); font-size:10px; color:var(--text-muted); }
+</style>
+</head>
+<body>
+  <div class="item"><div class="box" style="border-radius:0"></div><div class="lbl">none</div><div class="px">0</div></div>
+  <div class="item"><div class="box" style="border-radius:2px"></div><div class="lbl">xs</div><div class="px">2</div></div>
+  <div class="item"><div class="box" style="border-radius:4px"></div><div class="lbl">sm</div><div class="px">4</div></div>
+  <div class="item"><div class="box" style="border-radius:6px"></div><div class="lbl">md ★</div><div class="px">6</div></div>
+  <div class="item"><div class="box" style="border-radius:10px"></div><div class="lbl">lg</div><div class="px">10</div></div>
+  <div class="item"><div class="box" style="border-radius:6px;border:0;border-left:4px solid var(--yellow-500);background:var(--steel-50)"></div><div class="lbl">bar</div><div class="px">4px ◀</div></div>
+</body>
+</html>

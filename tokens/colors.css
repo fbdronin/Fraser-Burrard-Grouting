@@ -1,0 +1,82 @@
+/* ============================================================
+   COLORS — Fraser Burrard Grouting
+   Brand: deep navy + golden safety yellow, on steel/concrete neutrals.
+   Sampled from the FBG maple-leaf-and-wave mark.
+   ============================================================ */
+
+:root {
+  /* ---- Brand: Blue family (from the wave + leaf shading) ---- */
+  --blue-950: #0C2237;   /* near-black navy, hero overlays */
+  --blue-900: #11365A;   /* deep navy — primary brand blue */
+  --blue-800: #163F69;
+  --blue-700: #1F5C97;   /* mid blue — links, secondary fills */
+  --blue-600: #2E72B8;   /* bright blue — interactive accent */
+  --blue-400: #6FA8DC;   /* sky — gradients, tints */
+  --blue-200: #B6D2EC;
+  --blue-100: #DCEAF6;
+  --blue-50:  #EEF5FB;
+
+  /* ---- Brand: Yellow / safety amber (from the maple leaf) ---- */
+  --yellow-500: #F4C20D; /* primary brand yellow — hi-vis accent */
+  --yellow-600: #E0A800; /* hover / yellow text on light */
+  --yellow-700: #B8860B; /* deep amber — yellow text legibility */
+  --yellow-200: #FBE9A0;
+  --yellow-100: #FDF3CC;
+  --yellow-50:  #FEFAE8;
+
+  /* ---- Neutrals: steel & concrete ---- */
+  --steel-950: #0E1B27;
+  --steel-900: #16242F;
+  --steel-800: #22323F;
+  --steel-700: #324452;
+  --steel-600: #475A69;
+  --steel-500: #647683;
+  --steel-400: #8B9AA6;
+  --steel-300: #B2BEC8;
+  --steel-200: #D2DAE1;
+  --steel-100: #E6EBEF;
+  --steel-50:  #F3F6F8;
+  --white:     #FFFFFF;
+
+  /* ---- Semantic status ---- */
+  --success-600: #2E7D45;
+  --success-100: #DCEEE1;
+  --warning-600: #C77A0A;
+  --warning-100: #FBE9CC;
+  --danger-600:  #C0392B;
+  --danger-100:  #F8DAD5;
+  --info-600:    #1F5C97;
+  --info-100:    #DCEAF6;
+
+  /* ============================================================
+     SEMANTIC ALIASES — reference these in components
+     ============================================================ */
+  --color-brand:           var(--blue-900);
+  --color-brand-bright:    var(--blue-600);
+  --color-accent:          var(--yellow-500);
+  --color-accent-ink:      var(--yellow-700);
+
+  /* Surfaces */
+  --surface-page:          var(--steel-50);
+  --surface-card:          var(--white);
+  --surface-sunken:        var(--steel-100);
+  --surface-inverse:       var(--blue-900);
+  --surface-inverse-deep:  var(--blue-950);
+
+  /* Text */
+  --text-strong:           var(--steel-950);
+  --text-body:             var(--steel-700);
+  --text-muted:            var(--steel-500);
+  --text-on-brand:         var(--white);
+  --text-on-accent:        var(--blue-950);
+  --text-link:             var(--blue-700);
+
+  /* Lines & borders */
+  --border-subtle:         var(--steel-200);
+  --border-strong:         var(--steel-300);
+  --border-brand:          var(--blue-900);
+  --rule-accent:           var(--yellow-500);
+
+  /* Focus */
+  --focus-ring:            var(--blue-600);
+}

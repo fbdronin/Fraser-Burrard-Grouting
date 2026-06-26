@@ -1,0 +1,31 @@
+/* ============================================================
+   EFFECTS — shadows, gradients, motion
+   Restrained, hardware-grade. Shadows are tight and cool;
+   no soft glowing blur. Yellow never used in shadows.
+   ============================================================ */
+
+:root {
+  /* ---- Elevation (cool, tight, contractor-grade) ---- */
+  --shadow-xs:  0 1px 2px rgba(14, 27, 39, 0.08);
+  --shadow-sm:  0 1px 3px rgba(14, 27, 39, 0.10), 0 1px 2px rgba(14, 27, 39, 0.06);
+  --shadow-md:  0 4px 12px rgba(14, 27, 39, 0.10), 0 2px 4px rgba(14, 27, 39, 0.06);
+  --shadow-lg:  0 12px 28px rgba(14, 27, 39, 0.14), 0 4px 8px rgba(14, 27, 39, 0.08);
+  --shadow-inset: inset 0 1px 2px rgba(14, 27, 39, 0.12);
+
+  /* ---- Brand gradients (the logo's navy→sky wave) ---- */
+  --gradient-wave: linear-gradient(120deg, var(--blue-950) 0%, var(--blue-800) 45%, var(--blue-600) 100%);
+  --gradient-steel: linear-gradient(180deg, var(--steel-900) 0%, var(--steel-950) 100%);
+  /* image-overlay scrim for hero photos */
+  --scrim-hero: linear-gradient(90deg, rgba(12,34,55,0.92) 0%, rgba(12,34,55,0.72) 45%, rgba(12,34,55,0.30) 100%); /* @kind other */
+  --scrim-bottom: linear-gradient(180deg, rgba(12,34,55,0) 0%, rgba(12,34,55,0.85) 100%); /* @kind other */
+
+  /* ---- Hazard / hi-vis stripe (industrial motif, use sparingly) ---- */
+  --hazard-stripe: repeating-linear-gradient(-45deg, var(--yellow-500) 0 14px, var(--blue-950) 14px 28px);
+
+  /* ---- Motion ---- */
+  --ease-standard: cubic-bezier(0.4, 0.0, 0.2, 1); /* @kind other */
+  --ease-out:      cubic-bezier(0.16, 1, 0.3, 1); /* @kind other */
+  --duration-fast:   120ms; /* @kind other */
+  --duration-base:   200ms; /* @kind other */
+  --duration-slow:   360ms; /* @kind other */
+}

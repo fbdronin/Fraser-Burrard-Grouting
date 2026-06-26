@@ -1,0 +1,24 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Semantic Status" subtitle="Success, warning, danger, info" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../styles.css">
+<style>
+  body { margin: 0; padding: 20px; background: var(--surface-card); }
+  .row { display: flex; gap: 12px; }
+  .sw { flex: 1 1 0; }
+  .pair { display: flex; height: 52px; border-radius: var(--radius-sm); overflow: hidden; border: 1px solid var(--border-subtle); }
+  .pair > div { flex: 1; }
+  .name { font-family: var(--font-mono); font-size: 11px; color: var(--text-strong); margin-top: 7px; text-transform: uppercase; letter-spacing: .04em; }
+</style>
+</head>
+<body>
+  <div class="row">
+    <div class="sw"><div class="pair"><div style="background:var(--success-600)"></div><div style="background:var(--success-100)"></div></div><div class="name">Success</div></div>
+    <div class="sw"><div class="pair"><div style="background:var(--warning-600)"></div><div style="background:var(--warning-100)"></div></div><div class="name">Warning</div></div>
+    <div class="sw"><div class="pair"><div style="background:var(--danger-600)"></div><div style="background:var(--danger-100)"></div></div><div class="name">Danger</div></div>
+    <div class="sw"><div class="pair"><div style="background:var(--info-600)"></div><div style="background:var(--info-100)"></div></div><div class="name">Info</div></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact | Fraser Burrard Grouting</title>
+<meta name="description" content="Request a grouting quote or site assessment from Fraser Burrard Grouting. 24/7 emergency line for active water-ingress leaks: 604 940 9177. Maple Ridge, BC.">
+<link rel="icon" type="image/png" href="assets/logo-grouting-transparent.png">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="css/site.css">
+<script src="https://unpkg.com/lucide@0.453.0/dist/umd/lucide.min.js" defer></script>
+<script src="js/site.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-utility">
+    <span class="loc"><i data-lucide="map-pin" style="width:14px;height:14px"></i> Maple Ridge, BC &middot; Serving the Lower Mainland</span>
+    <a href="tel:6049409177" class="phone"><i data-lucide="phone" style="width:14px;height:14px"></i> 604 940 9177</a>
+  </div>
+  <div class="header-main">
+    <a href="index.html" class="brand">
+      <img src="assets/logo-grouting-reversed.png" alt="Fraser Burrard Grouting logo">
+      <span class="brand-name">Fraser Burrard<br><span class="accent">Grouting</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+      <i data-lucide="menu" style="width:20px;height:20px"></i>
+    </button>
+    <nav class="main-nav" aria-label="Primary">
+      <a class="nav-link" href="index.html">Home</a>
+      <a class="nav-link" href="services.html">Services</a>
+      <a class="nav-link" href="projects.html">Projects</a>
+      <a class="nav-link" href="about.html">About</a>
+      <a class="nav-link" href="contact.html" aria-current="page">Contact</a>
+      <div class="nav-cta"><a class="btn btn--accent btn--sm" href="contact.html"><i data-lucide="file-text" style="width:16px;height:16px"></i> Request a quote</a></div>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-header">
+    <div class="page-header__inner">
+      <span class="eyebrow eyebrow--on-dark">Contact</span>
+      <h1>Get in touch about your project</h1>
+      <p>Tell us what you&rsquo;re dealing with. For active leaks, call our 24/7 line and a specialist will respond.</p>
+    </div>
+  </section>
+
+  <section class="section section--steel">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- form -->
+        <div class="card card--lg card--md-elevation contact-form">
+
+          <div id="form-wrap">
+            <h2>Request a quote</h2>
+            <p class="field__hint">Fields marked <span style="color:var(--danger-600)">*</span> are required.</p>
+
+            <form id="quote-form" novalidate>
+              <div class="grid grid-2">
+                <div class="field">
+                  <label class="field__label" for="name">Full name <span class="req">*</span></label>
+                  <input class="input" type="text" id="name" name="name" placeholder="Jane Doe" required>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="org">Organization</label>
+                  <input class="input" type="text" id="org" name="org" placeholder="City / company / strata">
+                </div>
+                <div class="field">
+                  <label class="field__label" for="email">Email address <span class="req">*</span></label>
+                  <div class="input-wrap">
+                    <span class="ic"><i data-lucide="mail" style="width:16px;height:16px"></i></span>
+                    <input class="input input--icon" type="email" id="email" name="email" placeholder="you@org.ca" required>
+                  </div>
+                </div>
+                <div class="field">
+                  <label class="field__label" for="site">Site location</label>
+                  <div class="input-wrap">
+                    <span class="ic"><i data-lucide="map-pin" style="width:16px;height:16px"></i></span>
+                    <input class="input input--icon" type="text" id="site" name="site" placeholder="City / address">
+                  </div>
+                </div>
+              </div>
+
+              <div class="full-row">
+                <label class="field__label" style="display:block; margin-bottom:6px;">Service needed</label>
+                <div class="service-pills" role="group" aria-label="Service needed">
+                  <button type="button" class="pill" data-service="Sewer & Storm Mains" aria-pressed="true">Sewer &amp; Storm Mains</button>
+                  <button type="button" class="pill" data-service="Foundation Waterproofing" aria-pressed="false">Foundation Waterproofing</button>
+                  <button type="button" class="pill" data-service="Sumps & Elevator Pits" aria-pressed="false">Sumps &amp; Elevator Pits</button>
+                  <button type="button" class="pill" data-service="Manhole & Chamber Rehab" aria-pressed="false">Manhole &amp; Chamber Rehab</button>
+                  <button type="button" class="pill" data-service="Pipe Joint & Lateral Sealing" aria-pressed="false">Pipe Joint &amp; Lateral Sealing</button>
+                  <button type="button" class="pill" data-service="Curtain & Permeation Grouting" aria-pressed="false">Curtain &amp; Permeation Grouting</button>
+                  <button type="button" class="pill" data-service="Marine & Underwater Grouting" aria-pressed="false">Marine &amp; Underwater Grouting</button>
+                </div>
+                <input type="hidden" id="service-needed" name="service" value="Sewer & Storm Mains">
+              </div>
+
+              <div class="full-row field">
+                <label class="field__label" for="message">What are you dealing with? <span class="req">*</span></label>
+                <textarea class="input" id="message" name="message" rows="5" placeholder="Describe the leak, structure, and any deadlines&hellip;" required></textarea>
+              </div>
+
+              <div class="form-actions">
+                <button type="submit" class="btn btn--accent btn--lg"><i data-lucide="send" style="width:18px;height:18px"></i> Send request</button>
+                <span class="form-note">We reply within one business day.</span>
+              </div>
+            </form>
+          </div>
+
+          <div id="success-wrap" class="success-state" hidden tabindex="-1">
+            <div class="success-state__icon"><i data-lucide="check-circle-2" style="width:56px;height:56px"></i></div>
+            <h2>Request received</h2>
+            <p>Thanks, <span id="success-name">there</span>. A grouting specialist will reply within one business day.</p>
+            <button type="button" id="submit-another" class="btn btn--secondary">Submit another</button>
+          </div>
+
+        </div>
+
+        <!-- sidebar -->
+        <div class="contact-sidebar">
+          <div class="emergency-card">
+            <div class="emergency-card__label">// Emergency line</div>
+            <a href="tel:6049409177"><i data-lucide="phone" style="width:30px;height:30px"></i> 604 940 9177</a>
+            <p>Available 24/7 for active water-ingress emergencies.</p>
+          </div>
+
+          <div class="card card--lg">
+            <div class="contact-detail-list">
+              <div class="footer-line"><i data-lucide="mail" style="width:18px;height:18px"></i> grouting@fbdiving.com</div>
+              <div class="footer-line"><i data-lucide="printer" style="width:18px;height:18px"></i> 604 940 9197</div>
+              <div class="footer-line"><i data-lucide="map-pin" style="width:18px;height:18px"></i> 25189 Dewdney Trunk Rd, Maple Ridge, BC</div>
+              <div class="footer-line"><i data-lucide="clock" style="width:18px;height:18px"></i> Mon&ndash;Fri 7:00&ndash;17:00 &middot; 24/7 on call</div>
+            </div>
+            <div class="contact-badges">
+              <span class="badge badge--success badge--sm"><i data-lucide="shield-check"></i> WCB / CSA</span>
+              <span class="badge badge--sm">Est. 1969</span>
+              <span class="badge badge--accent badge--sm">24/7</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="hazard-bar"></div>
+  <div class="footer-grid">
+    <div>
+      <img src="assets/logo-grouting-reversed.png" alt="Fraser Burrard Grouting logo">
+      <p>A division of Fraser Burrard Diving Ltd. Engineered water-ingress solutions for municipalities, property managers, and civil contractors across British Columbia.</p>
+      <div class="footer-tags">
+        <span class="footer-tag">WCB / CSA</span>
+        <span class="footer-tag">Est. 1969</span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <div class="footer-head">Navigate</div>
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-col">
+      <div class="footer-head">Get in touch</div>
+      <span class="footer-line"><i data-lucide="phone" style="width:16px;height:16px"></i> 604 940 9177</span>
+      <span class="footer-line"><i data-lucide="printer" style="width:16px;height:16px"></i> 604 940 9197</span>
+      <span class="footer-line"><i data-lucide="mail" style="width:16px;height:16px"></i> grouting@fbdiving.com</span>
+      <span class="footer-line"><i data-lucide="map-pin" style="width:16px;height:16px"></i> 25189 Dewdney Trunk Rd,<br>Maple Ridge, BC V4R 1X6</span>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; <span id="copyright-year">2026</span> Fraser Burrard Grouting &middot; A Fraser Burrard Diving Ltd. division</span>
+    <span>Experience that counts.</span>
+  </div>
+</footer>
+
+</body>
+</html>

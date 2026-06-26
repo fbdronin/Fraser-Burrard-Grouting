@@ -1,0 +1,9 @@
+/* ============================================================
+   Fraser Burrard Grouting — Webfonts
+   Loaded via Google Fonts CDN (see readme: font substitution note).
+   Display:  Barlow Condensed  — infrastructure / highway-signage feel
+   Body:     Barlow            — humanist industrial sans
+   Data:     IBM Plex Mono     — specs, measurements, codes
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap');

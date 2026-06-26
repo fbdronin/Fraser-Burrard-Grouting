@@ -1,0 +1,41 @@
+/* ============================================================
+   SPACING & LAYOUT — Fraser Burrard Grouting
+   8px base grid. Industrial layouts favour generous gutters
+   and a hard structural feel (square-ish corners).
+   ============================================================ */
+
+:root {
+  /* ---- Spacing scale (8px grid, with 2/4 micro-steps) ---- */
+  --space-0:   0;
+  --space-1:   0.25rem;  /* 4 */
+  --space-2:   0.5rem;   /* 8 */
+  --space-3:   0.75rem;  /* 12 */
+  --space-4:   1rem;     /* 16 */
+  --space-5:   1.5rem;   /* 24 */
+  --space-6:   2rem;     /* 32 */
+  --space-7:   3rem;     /* 48 */
+  --space-8:   4rem;     /* 64 */
+  --space-9:   6rem;     /* 96 */
+  --space-10:  8rem;     /* 128 */
+
+  /* ---- Container widths ---- */
+  --container-narrow: 720px;
+  --container-text:   880px;
+  --container-base:   1140px;
+  --container-wide:   1320px;
+  --gutter:           clamp(1.25rem, 4vw, 4rem); /* @kind spacing */
+
+  /* ---- Radii — industrial = tight, hard corners ---- */
+  --radius-none: 0;
+  --radius-xs:   2px;
+  --radius-sm:   4px;
+  --radius-md:   6px;   /* default cards / inputs */
+  --radius-lg:   10px;
+  --radius-pill: 999px;
+
+  /* ---- Border widths ---- */
+  --border-hair: 1px;
+  --border-thin: 1.5px;
+  --border-bold: 2px;
+  --border-bar:  4px;  /* yellow accent rules / left bars */
+}
