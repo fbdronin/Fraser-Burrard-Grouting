@@ -87,4 +87,41 @@
       });
     }
   });
+
+  // Intro spray animation (home page only) — a grout hose swings into
+  // frame and sprays foam across the screen on first load, then fades
+  // to reveal the hero. Skips for reduced-motion users and only plays
+  // once per browser session so repeat visits/navigations aren't slowed.
+  document.addEventListener("DOMContentLoaded", function () {
+    var overlay = document.getElementById("intro-spray");
+    if (!overlay) return;
+
+    var reduceMotion = window.matchMedia &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var alreadyPlayed = false;
+    try { alreadyPlayed = sessionStorage.getItem("fbgIntroPlayed") === "1"; } catch (e) {}
+
+    if (reduceMotion || alreadyPlayed) {
+      overlay.classList.add("is-done");
+      return;
+    }
+
+    document.body.classList.add("intro-spray-lock");
+    overlay.classList.add("is-active");
+
+    var finished = false;
+    function finish() {
+      if (finished) return;
+      finished = true;
+      overlay.classList.add("is-leaving");
+      document.body.classList.remove("intro-spray-lock");
+      window.setTimeout(function () { overlay.classList.add("is-done"); }, 600);
+      try { sessionStorage.setItem("fbgIntroPlayed", "1"); } catch (e) {}
+    }
+
+    var skipBtn = overlay.querySelector(".intro-spray__skip");
+    if (skipBtn) skipBtn.addEventListener("click", finish);
+
+    window.setTimeout(finish, 2200);
+  });
 })();

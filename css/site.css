@@ -476,4 +476,89 @@ textarea.input { height: auto; padding: 12px 14px; resize: vertical; }
 .contact-detail-list { display: flex; flex-direction: column; gap: 14px; }
 .contact-detail-list .footer-line { color: var(--text-body); }
 .contact-detail-list .footer-line svg { color: var(--blue-700); }
-.contact-badges { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border-subtle); display: flex; g
+
+/* ============================================================
+   INTRO SPRAY ANIMATION (home page load only)
+   A grout hose swings into frame and sprays foam across the
+   screen, then fades to reveal the hero. Respects reduced motion
+   and plays once per browser session.
+   ============================================================ */
+body.intro-spray-lock { overflow: hidden; }
+
+.intro-spray {
+  position: fixed; inset: 0; z-index: 999;
+  overflow: hidden; background: transparent; pointer-events: none;
+}
+.intro-spray.is-active { pointer-events: auto; }
+.intro-spray.is-leaving { transition: opacity .55s ease; opacity: 0; }
+.intro-spray.is-done { display: none; }
+
+.intro-spray__skip {
+  position: absolute; right: 20px; bottom: 20px; z-index: 3; pointer-events: auto;
+  background: rgba(14,27,39,.55); color: var(--white); font-family: var(--font-mono, inherit);
+  border: 1px solid rgba(255,255,255,.35); border-radius: var(--radius-sm);
+  font-size: 12.5px; letter-spacing: .04em; padding: 9px 16px; cursor: pointer;
+  opacity: 0; animation: introFadeIn .3s ease .4s forwards;
+}
+.intro-spray__skip:hover { background: rgba(14,27,39,.82); }
+
+.intro-spray__hose {
+  position: absolute; right: -2vw; bottom: -8vh;
+  width: min(48vw, 440px); height: min(48vw, 440px);
+  transform: translate(20%, 45%) rotate(10deg); opacity: 0;
+  animation: hoseIn .5s cubic-bezier(.22,.9,.32,1.1) .05s forwards,
+             hoseShake 1.3s ease-in-out .55s 3;
+  filter: drop-shadow(0 10px 20px rgba(0,0,0,.35));
+}
+.intro-spray__hose .hose__tube { fill: none; stroke: var(--steel-700); stroke-width: 16; stroke-linecap: round; }
+.intro-spray__hose .hose__clamp { fill: var(--yellow-500); }
+.intro-spray__hose .hose__nozzle { fill: var(--steel-900); }
+
+@keyframes hoseIn {
+  from { transform: translate(20%, 45%) rotate(10deg); opacity: 0; }
+  to   { transform: translate(6%, 28%) rotate(5deg); opacity: 1; }
+}
+@keyframes hoseShake {
+  0%, 100% { transform: translate(6%, 28%) rotate(5deg); }
+  25%      { transform: translate(5%, 27%) rotate(2deg); }
+  50%      { transform: translate(7%, 29%) rotate(7deg); }
+  75%      { transform: translate(6%, 28%) rotate(3deg); }
+}
+
+.intro-spray__cone {
+  position: absolute; right: 16vw; bottom: 24vh;
+  width: 24px; height: 24px; border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #FFFDF6 0%, #F4EDD9 45%, #E2D49E 100%);
+  transform: scale(0);
+  animation: foamBurst 1.45s cubic-bezier(.22,.7,.3,1) .52s forwards;
+}
+@keyframes foamBurst { to { transform: scale(70); } }
+
+.foam-blob {
+  position: absolute; opacity: 0; transform: scale(0);
+  border-radius: 48% 52% 55% 45% / 55% 45% 55% 45%;
+  background: radial-gradient(circle at 35% 30%, #FFFDF6 0%, #F4EDD9 55%, #E2D49E 100%);
+  box-shadow: inset 0 0 18px rgba(255,255,255,.5);
+  animation: foamPop .85s ease-out forwards;
+}
+.intro-spray__blobs .fb-1 { right: 22vw; bottom: 34vh; width: 90px;  height: 90px;  animation-delay: .7s; }
+.intro-spray__blobs .fb-2 { right: 40vw; bottom: 24vh; width: 130px; height: 130px; animation-delay: .8s; }
+.intro-spray__blobs .fb-3 { right: 9vw;  bottom: 50vh; width: 110px; height: 110px; animation-delay: .9s; }
+.intro-spray__blobs .fb-4 { right: 56vw; bottom: 15vh; width: 150px; height: 150px; animation-delay: .95s; }
+.intro-spray__blobs .fb-5 { right: 30vw; bottom: 58vh; width: 100px; height: 100px; animation-delay: 1.05s; }
+.intro-spray__blobs .fb-6 { right: 70vw; bottom: 30vh; width: 140px; height: 140px; animation-delay: 1.1s; }
+@keyframes foamPop {
+  0%   { opacity: 0; transform: scale(0) rotate(0deg); }
+  60%  { opacity: 1; transform: scale(1.08) rotate(8deg); }
+  100% { opacity: 1; transform: scale(1) rotate(4deg); }
+}
+
+@keyframes introFadeIn { to { opacity: 1; } }
+
+@media (max-width: 640px) {
+  .intro-spray__hose { width: min(64vw, 320px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .intro-spray { display: none; }
+}
+.contact-badges { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border-subtle); display: flex; gap: 8px; flex-wrap: wrap; }
