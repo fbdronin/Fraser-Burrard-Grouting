@@ -562,3 +562,36 @@ body.intro-spray-lock { overflow: hidden; }
   .intro-spray { display: none; }
 }
 .contact-badges { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--border-subtle); display: flex; gap: 8px; flex-wrap: wrap; }
+
+
+/* ============================================================
+   CERTIFICATIONS
+   ============================================================ */
+.cert-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+@media (max-width: 800px) { .cert-grid { grid-template-columns: 1fr; } }
+.cert-card { border-top: 4px solid var(--yellow-500); padding-top: 18px; }
+.cert-card__icon { color: var(--blue-700); margin-bottom: 12px; }
+.cert-card__icon svg { width: 28px; height: 28px; }
+.cert-card h3 { font-size: 20px; margin: 0 0 8px; }
+.cert-card p { color: var(--text-body); font-size: 15px; margin: 0 0 10px; }
+.cert-card a { font-family: var(--font-mono); font-size: 12.5px; color: var(--blue-700); text-decoration: none; text-transform: uppercase; letter-spacing: .04em; }
+.cert-card a:hover { text-decoration: underline; }
+
+/* ============================================================
+   SERVICE / PROJECT DETAIL PAGES — shared bits
+   ============================================================ */
+.back-link {
+  display: inline-flex; align-items: center; gap: 6px; font-family: var(--font-mono);
+  font-size: 12.5px; text-transform: uppercase; letter-spacing: .06em; color: var(--yellow-500);
+  text-decoration: none; margin-bottom: 14px;
+}
+.back-link:hover { text-decoration: underline; }
+.back-link svg { width: 14px; height: 14px; }
+
+.included-list { margin: 22px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; }
+.included-list li { display: flex; gap: 10px; align-items: flex-start; font-size: 15.5px; color: var(--text-body); }
+.included-list svg { width: 18px; height: 18px; color: var(--success-600); flex: none; margin-top: 2px; }
+
+.related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+@media (max-width: 900px) { .related-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .related-grid { grid-template-columns: 1fr; } }
